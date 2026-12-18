@@ -42,3 +42,32 @@ document.querySelectorAll('.copy').forEach(button=>{
     }
   });
 });
+
+const specimen = document.querySelector('.specimen');
+if (specimen) {
+  const views=specimen.querySelector('.views');
+  const buttons=Array.from(views.querySelectorAll('button'));
+  const art=specimen.querySelector('.specimen-art');
+  const caption=specimen.querySelector('figcaption');
+  const labels=en ? {source:'Original',response:'Colour response',mask:'Class mask'}
+    : {source:'Исходный снимок',response:'Цветовой отклик',mask:'Маска классов'};
+  function preview(button) {
+    const mode=button.dataset.view;
+    specimen.dataset.active=mode;
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    const label=labels[mode]+(en?' · Synthetic deer on rock':' · Синтетический рисунок оленя на камне');
+    art.setAttribute('aria-label',label);
+    caption.textContent=label;
+  }
+  buttons.forEach((b,i)=>{
+    b.addEventListener('click',()=>preview(b));
+    b.addEventListener('keydown',e=>{
+      if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+      e.preventDefault();
+      const next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;
+      buttons[next].focus({preventScroll:true});
+      preview(buttons[next]);
+    });
+  });
+  views.hidden=false;
+}

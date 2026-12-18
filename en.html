@@ -16,8 +16,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Vitashevsky Professional","softwareVersion":"5.0.1","operatingSystem":"macOS","applicationCategory":"EducationalApplication","applicationSubCategory":"Rock art research","description":"Software for rock art research. Enhance faint traces of ochre, check them against the original photograph and prepare research plates.","inLanguage":["ru","en"],"author":{"@type":"Person","name":"Lev Eduardovich Gabyshev"}}</script>
 <title>Vitashevsky Professional — Rock art research</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=method2">
+<script defer src="site.js?v=method2"></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -73,13 +73,28 @@
 </ol>
 </section>
 <section class="wrap part method" id="method">
-<div class="contrast"><img src="mask.png" alt="Detail of the class mask showing candidate and ambiguous regions" loading="lazy"><div class="reg"></div>
-<span class="micro">02 / Class mask ×2</span></div>
+<figure class="specimen" data-active="mask">
+<div class="specimen-art" role="img" aria-label="Synthetic deer on stone. Colour response mask">
+<img src="before.jpg" class="rock" alt="" width="1600" height="1320">
+<img src="after.jpg" class="response" alt="" width="1600" height="1320">
+<img src="mask.png" class="classification" alt="" width="1600" height="1320">
+</div>
+<div class="views" role="group" aria-label="Image view" hidden>
+<button type="button" data-view="source" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 16l5-5 4 4 3-3 4 4M15 8h.1"/></svg>Source</button>
+<button type="button" data-view="response" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v5M12 17v5M2 12h5m10 0h5M4 12a8 8 0 1 1 16 0 8 8 0 1 1-16 0M11 12h2"/></svg>Response</button>
+<button type="button" data-view="mask" aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Mask</button>
+</div>
+<figcaption class="sr" aria-live="polite">Mask on a synthetic deer illustration</figcaption>
+</figure>
 <div>
 <h2 class="rubric">Colour analysis</h2>
 <h3>The <em>Gabyshev</em> method</h3>
-<p>The method compares the red signal at each pixel with the surrounding rock. Orange highlights strong responses in the slider at the top of the page.</p>
-<p>In full-resolution mode, select Mask. Amber marks candidates and turquoise marks uncertain areas. Check each region against the source. A mineral vein can also produce a strong response.</p>
+<p>The method compares the red signal in each pixel with the colour of the surrounding rock. Switch views to see where faint lines emerge on the stone.</p>
+<dl class="mask-key">
+<div><dt>Amber</dt><dd>Strong response. Check it against the source.</dd></div>
+<div><dt>Turquoise</dt><dd>Uncertain area. Inspect the edges of the stroke.</dd></div>
+</dl>
+<p class="caution">Colour alone cannot confirm pigment. A mineral vein may produce a similar response.</p>
 <a class="textlink" href="guide-en.html#control">Check a result<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
 </div>
 </section>

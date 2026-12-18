@@ -16,8 +16,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Vitashevsky Professional","softwareVersion":"5.0.1","operatingSystem":"macOS","applicationCategory":"EducationalApplication","applicationSubCategory":"Rock art research","description":"Программа для исследования наскального искусства. Проявляйте слабые следы охры, проверяйте их на исходном снимке и готовьте научные иллюстрации.","inLanguage":["ru","en"],"author":{"@type":"Person","name":"Лев Эдуардович Габышев"}}</script>
 <title>Vitashevsky Professional — исследование наскального искусства</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=method2">
+<script defer src="site.js?v=method2"></script>
 </head>
 <body>
 <a href="#main" class="skip">К содержанию</a>
@@ -73,13 +73,28 @@
 </ol>
 </section>
 <section class="wrap part method" id="method">
-<div class="contrast"><img src="mask.png" alt="Фрагмент маски классов с кандидатами и спорными участками" loading="lazy"><div class="reg"></div>
-<span class="micro">02 / Маска классов ×2</span></div>
+<figure class="specimen" data-active="mask">
+<div class="specimen-art" role="img" aria-label="Синтетический рисунок оленя на камне. Маска цветовых откликов">
+<img src="before.jpg" class="rock" alt="" width="1600" height="1320">
+<img src="after.jpg" class="response" alt="" width="1600" height="1320">
+<img src="mask.png" class="classification" alt="" width="1600" height="1320">
+</div>
+<div class="views" role="group" aria-label="Режим просмотра рисунка" hidden>
+<button type="button" data-view="source" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 16l5-5 4 4 3-3 4 4M15 8h.1"/></svg>Снимок</button>
+<button type="button" data-view="response" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v5M12 17v5M2 12h5m10 0h5M4 12a8 8 0 1 1 16 0 8 8 0 1 1-16 0M11 12h2"/></svg>Отклик</button>
+<button type="button" data-view="mask" aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Маска</button>
+</div>
+<figcaption class="sr" aria-live="polite">Маска на синтетическом рисунке оленя</figcaption>
+</figure>
 <div>
 <h2 class="rubric">Исследование цвета</h2>
 <h3>Метод <em>Gabyshev</em></h3>
-<p>Метод сравнивает красный сигнал в каждой точке с цветом соседней породы. На ползунке в начале страницы оранжевым выделены участки сильного отклика.</p>
-<p>В режиме полного разрешения нажмите «Маска». Янтарным отмечены участки для проверки, бирюзовым — спорные. Сопоставьте каждый с оригиналом. Минеральная прожилка тоже может дать сильный сигнал.</p>
+<p>Метод сравнивает красный цвет каждого пикселя с оттенком породы вокруг него. Переключайте слои, чтобы увидеть, где на камне проявляются слабые линии рисунка.</p>
+<dl class="mask-key">
+<div><dt>Янтарный</dt><dd>Выраженный отклик. Сверьте с исходником.</dd></div>
+<div><dt>Бирюзовый</dt><dd>Спорный участок. Проверьте границы штриха.</dd></div>
+</dl>
+<p class="caution">Цвет сам по себе не доказывает наличие краски. Минеральная прожилка может дать похожий отклик.</p>
 <a class="textlink" href="guide.html#control">Как проверить результат<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
 </div>
 </section>
