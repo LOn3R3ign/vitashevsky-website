@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Краткое руководство по рабочему процессу в Vitashevsky Professional для macOS.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="От снимка до отчёта · Vitashevsky Professional">
+<meta property="og:description" content="Краткое руководство по рабочему процессу в Vitashevsky Professional для macOS.">
+<meta property="og:type" content="website">
+<meta name="author" content="Лев Эдуардович Габышев">
+<meta name="theme-color" content="#131514">
+<link rel="alternate" hreflang="ru" href="guide.html">
+<link rel="alternate" hreflang="en" href="guide-en.html">
+
+<title>От снимка до отчёта · Vitashevsky Professional</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">К содержанию</a>
+<header><div class="wrap head"><a class="brand" href="index.html" lang="en"><img width="40" height="40" alt="" src="mark.svg"/>Vitashevsky</a>
+<nav id="menu" aria-label="Навигация">
+<a href="index.html#features">Возможности</a>
+<a href="index.html#method">Метод Gabyshev</a>
+<a href="#main" aria-current="page">Руководство</a>
+<a href="index.html#questions">Вопросы</a>
+</nav>
+<div class="tools"><a class="lang" data-switch href="guide-en.html" hreflang="en" aria-label="Read in English">EN</a>
+<a class="button slim" href="index.html#licence">Обсудить покупку<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="open-nav" aria-controls="menu" aria-expanded="false" aria-label="Меню"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button></div>
+</div></header>
+<main id="main">
+<div class="wrap guide"><p class="kicker"><i></i>Руководство</p><h1>От снимка до отчёта</h1>
+<p class="lead">Краткое руководство по рабочему процессу в Vitashevsky Professional для macOS.</p><div class="guide-grid">
+<aside><a href="#start"><b>01</b>Установка</a><a href="#prepare"><b>02</b>Подготовка проекта</a><a href="#control"><b>03</b>Проверка отклика</a><a href="#record"><b>04</b>Прорисовка и измерения</a><a href="#output"><b>05</b>Экспорт исследования</a><a href="#privacy"><b>06</b>Конфиденциальность</a></aside>
+<div><section id="start"><h2><b>01</b>Установка</h2><p>На Mac откройте меню  и выберите «Об этом Mac». По электронной почте запросите у автора сборку x64 для Intel или arm64 для Apple Silicon. Перед открытием сверьте контрольную сумму пакета с полученной от автора.</p><p>Для DMG откройте образ и перенесите приложение в «Программы». Для PKG следуйте мастеру установки. При первом запуске выберите пробный период или активацию. Если macOS блокирует установку, запросите у автора проверенную сборку.</p></section><section id="prepare"><h2><b>02</b>Подготовка проекта</h2><p>Оставьте исходник в отдельной папке и работайте с копией. Запишите параметры съёмки, условия освещения и масштаб. Добавьте фото и откройте его в редакторе. Сохраните проект через ⌘S, для отдельной версии используйте ⇧⌘S.</p><p>Для сравнения RGB-профилей выделите область с предполагаемым штрихом и соседней породой. Включите в неё и естественное пятно как контроль. Сравните результаты в одинаковом масштабе.</p></section><section id="control"><h2><b>03</b>Проверка отклика</h2><p>Для анализа всего кадра выберите метод Gabyshev. При работе с крупным снимком или TIFF RGB16 используйте полноразмерный режим. Сохраните исходные результаты в отдельную папку. Для количественного анализа используйте исходные карты вместо уменьшенного превью.</p><p>На странице продукта показан синтетический контроль 1600 × 1320 пикселей. Мы создали текстуру математически и добавили условное изображение оленя. Числовой отклик для основного правила и дополнительного строгого фильтра 2.0 одинаков. Иллюстрации слайдера сжаты в JPEG после расчёта.</p><p>Строгий фильтр переводит часть кандидатов в неоднозначные участки. На 63 дополнительных синтетических полях с известной маской ложных срабатываний стало меньше (59 706 против 63 729 пикселей), но полнота обнаружения снизилась с 30,07 до 28,33 %, а F1 — с 0,436 до 0,418. В этом тесте положительными считались только кандидаты, все остальные доступные пиксели считались отрицательными. Это контроль алгоритма на цифровых мишенях. Полевую точность он не устанавливает.</p><p>Вернитесь к исходнику. Сравните непрерывность линии, цвет естественных прожилок и расположение трещин. Проверьте другой кадр при ином освещении. Сильный отклик может возникнуть и на фоне, а подлинный штрих может остаться незамеченным.</p><img class="strict-image" src="labels-2.png" width="1600" height="1320" alt="Строгая карта 2.0. Золотые пиксели — кандидаты, бирюзовые — спорные."><a class="textlink" href="index.html#main">Сравнить изображения<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></section><section id="record"><h2><b>04</b>Прорисовка и измерения</h2><p>В панели слоёв создайте слой для наблюдений. Инструментом «Перо» обведите только различимые участки. Переключайте видимость слоя, чтобы видеть исходный контур. Обозначьте сомнительные места отдельно, реконструкции храните в отдельном слое.</p><p>Привяжите масштаб к известному отрезку в плоскости рисунка. Если привязки нет, укажите размеры в пикселях. Перед измерениями исключите гипотезы и проверьте границы маски.</p></section><section id="output"><h2><b>05</b>Экспорт исследования</h2><p>Подготовьте исходное изображение, проявленный слой и проверенную прорисовку в одном масштабе. В меню экспорта сохраните видимые слои в PNG и протокол исследования. К итоговой таблице добавьте имя метода, версию, параметры и обозначения цветов.</p><p>Откройте сохранённый проект и сверьте контрольный фрагмент с экспортом. Перед публикацией удалите конфиденциальные сведения из копии отчёта.</p></section><section id="privacy"><h2><b>06</b>Конфиденциальность</h2><p>Страницы используют локальные ресурсы без встроенных счётчиков и форм загрузки. Хостинг может вести технические журналы. Почтовые ссылки лишь открывают черновик. При отправке автор получит ваш адрес, текст и добавленные вами вложения.</p><p>Для закрытых материалов используйте локальную обработку. При обращении к внешнему ИИ сервис может получить текст запроса, контекст и превью. Согласуйте передачу с владельцем материалов заранее. Не отправляйте файлы проектов, ключи и координаты в письме о покупке.</p></section>
+<a href="mailto:petroglyphs@mailfence.com?subject=Vitashevsky%20Professional%20%C2%B7%20%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%20%D0%BD%D0%B0%2030%20%D0%B4%D0%BD%D0%B5%D0%B9&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9B%D0%B5%D0%B2!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20Vitashevsky%20Professional%20%D0%B2%20%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%2030%20%D0%B4%D0%BD%D0%B5%D0%B9.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D1%83%D1%8E%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D1%83%20%D0%B8%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83.%0A%0A%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F%20macOS%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%20%E2%80%94%20%0A%D0%9A%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BE%D0%B2%20%E2%80%94%20" class="button solid">Запросить пробную версию<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></div></main>
+<footer class="wrap"><div class="footline"><a class="brand" href="index.html" lang="en"><img width="40" height="40" alt="" src="mark.svg"/>Vitashevsky</a>
+<a href="index.html#licence">Условия и доступ</a><a href="guide.html#privacy">Конфиденциальность</a>
+<a href="#main">Наверх ↑</a></div>
+<div class="credit"><span>© 2026 Лев Эдуардович Габышев</span><span>Для исследования наскального искусства</span></div></footer>
+</body></html>
